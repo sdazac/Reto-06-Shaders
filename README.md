@@ -34,10 +34,9 @@ La serie cubre desde los conceptos más básicos hasta efectos más avanzados:
 
 > Explicación del funcionamiento del shader de transparencia (Alpha Blending y Alpha Clipping).
 
-[![Video explicación Ejercicio 3](https://img.youtube.com/vi/VIDEO_ID_AQUI/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID_AQUI)
+[![Video explicación Ejercicio 3](https://img.youtube.com/vi/VIDEO_ID_AQUI/maxresdefault.jpg)]([https://www.youtube.com/watch?v=VIDEO_ID_AQUI](https://youtu.be/-jfYKjluyNI))
 
-> ⚠️ **Reemplaza `VIDEO_ID_AQUI`** con el ID de tu video de YouTube (la parte después de `?v=` en el link).  
-> Ejemplo: si tu link es `https://www.youtube.com/watch?v=abc123`, el ID es `abc123`.
+> https://youtu.be/-jfYKjluyNI 
 
 ---
 
